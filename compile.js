@@ -13,6 +13,8 @@ const input = {
 		},
 	},
 	settings: {
+		// Newer solc defaults to a newer EVM than ganache (shanghai) supports.
+		evmVersion: "shanghai",
 		outputSelection: {
 			"*": {
 				"*": ["*"],
